@@ -1,0 +1,12 @@
+**
+!app.py
+!requirements.txt
+!plant_disease/
+!plant_disease/*.py
+!templates/
+!templates/*.html
+!static/
+!static/**
+!artifacts/
+!artifacts/classifier.onnx
+!artifacts/classifier.json

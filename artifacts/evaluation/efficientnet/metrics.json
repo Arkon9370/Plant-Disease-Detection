@@ -1,0 +1,32 @@
+{
+  "architecture": "efficientnet_b0",
+  "image_size": 160,
+  "checkpoint_epoch": 5,
+  "test_images": 10709,
+  "accuracy": 0.9927164067606686,
+  "macro": {
+    "precision": 0.9914420301796445,
+    "recall": 0.9908281141813579,
+    "f1-score": 0.9910504211724621,
+    "support": 10709.0
+  },
+  "weighted": {
+    "precision": 0.9928407336424214,
+    "recall": 0.9927164067606686,
+    "f1-score": 0.9927253070119765,
+    "support": 10709.0
+  },
+  "batch_evaluation_seconds": 19.76,
+  "device": "cuda",
+  "additional_source": {
+    "test_images": 4065,
+    "classes": 15,
+    "accuracy": 0.9886838868388684,
+    "macro": {
+      "precision": 0.9907486022349389,
+      "recall": 0.987656528828857,
+      "f1-score": 0.9891151418487273,
+      "support": 4065.0
+    }
+  }
+}

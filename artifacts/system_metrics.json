@@ -1,0 +1,30 @@
+{
+  "requests": 36,
+  "container_memory_limit_mib": 512,
+  "container_cpu_limit": 0.1,
+  "server_latency_ms": {
+    "median": 199.7,
+    "p95": 289.8
+  },
+  "http_latency_ms": {
+    "median": 291.1,
+    "p95": 299.7
+  },
+  "sample_predictions": [
+    {
+      "sample": "apple.jpg",
+      "crop": "Apple",
+      "condition": "Healthy"
+    },
+    {
+      "sample": "corn.jpg",
+      "crop": "Corn",
+      "condition": "Common rust"
+    },
+    {
+      "sample": "tomato.jpg",
+      "crop": "Tomato",
+      "condition": "Late blight"
+    }
+  ]
+}

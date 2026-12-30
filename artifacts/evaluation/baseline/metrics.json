@@ -1,0 +1,32 @@
+{
+  "architecture": "baseline",
+  "image_size": 96,
+  "checkpoint_epoch": 8,
+  "test_images": 10709,
+  "accuracy": 0.9467737417125782,
+  "macro": {
+    "precision": 0.9336344031277687,
+    "recall": 0.9266042984697407,
+    "f1-score": 0.9259916242905587,
+    "support": 10709.0
+  },
+  "weighted": {
+    "precision": 0.9506731038028788,
+    "recall": 0.9467737417125782,
+    "f1-score": 0.9466734653762037,
+    "support": 10709.0
+  },
+  "batch_evaluation_seconds": 5.28,
+  "device": "cuda",
+  "additional_source": {
+    "test_images": 4065,
+    "classes": 15,
+    "accuracy": 0.9198031980319803,
+    "macro": {
+      "precision": 0.9346893569149345,
+      "recall": 0.9000959396939325,
+      "f1-score": 0.9122556529025825,
+      "support": 4065.0
+    }
+  }
+}
